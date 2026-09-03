@@ -1,4 +1,5 @@
-﻿<title>Stephan Praweera</title>
+﻿<meta charset="UTF-8" />
+<title>Stephan Praweera</title>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <style>
 
@@ -260,6 +261,7 @@ section + section { border-top: 1px solid var(--line); }
 }
 .card-link:hover { color: var(--accent-strong); }
 .card-link svg { width: 13px; height: 13px; stroke: currentColor; }
+.card-links { display: flex; flex-wrap: wrap; gap: 16px; }
 
 .other-builds {
   margin-top: 24px;
@@ -344,10 +346,10 @@ footer p.lede { color: var(--ink-soft); max-width: 42ch; }
 <div class="wrap hero">
   <div class="hero-grid">
     <div>
-      <p class="eyebrow">IT Undergraduate â€” Full-Stack &amp; ML</p>
+      <p class="eyebrow">IT Undergraduate — Full-Stack &amp; ML</p>
       <h1>Stephan Praweera</h1>
-      <p class="hero-role">Third-year BIT, Lanka Nippon BizTech Institute Â· Wattala, Sri Lanka</p>
-      <p class="hero-lede">I build the interface, the API, and â€” often â€” the model underneath it. Most recently I led a team shipping a full production-style app end to end; on my own time I train and serve small ML models just to see how they behave in the real world.</p>
+      <p class="hero-role">Third-year BIT, Lanka Nippon BizTech Institute · Wattala, Sri Lanka</p>
+      <p class="hero-lede">I build the interface, the API, and — often — the model underneath it. Most recently I led a team shipping a full production-style app end to end; on my own time I train and serve small ML models just to see how they behave in the real world.</p>
       <div class="contact-row">
         <a href="mailto:stephanwasalathanthrige@gmail.com">
           <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M3 5h18v14H3z"/><path d="m3 6 9 7 9-7"/></svg>
@@ -372,7 +374,7 @@ footer p.lede { color: var(--ink-soft); max-width: 42ch; }
       <canvas id="reg-chart" width="360" height="300" role="img" aria-label="Scatter plot of housing data with a fitted regression line"></canvas>
       <div class="chart-caption">
         <span>house_price_predictor.py</span>
-        <span>RÂ² 0.81</span>
+        <span>R² 0.81</span>
       </div>
     </div>
   </div>
@@ -381,8 +383,8 @@ footer p.lede { color: var(--ink-soft); max-width: 42ch; }
 <section class="about">
   <div class="wrap">
     <div class="section-head"><h2>About</h2></div>
-    <p>I'm a third-year Information Technology undergraduate who learns by shipping. Most of what's below started as "can I actually build this" â€” a house-price model, a resume-matching tool, a pet-care platform with three different dashboards â€” and turned into a habit of finishing things end to end: data or design, through the API, into a UI someone could click through.</p>
-    <p>I'm most at home moving across the stack â€” React on the front, Node or Laravel or FastAPI underneath, MySQL holding it together â€” and I'm increasingly drawn to the seam between conventional software engineering and applied ML, where a model is just another service the frontend has to talk to.</p>
+    <p>I'm a third-year Information Technology undergraduate who learns by shipping. Most of what's below started as "can I actually build this" — a house-price model, a resume-matching tool, a pet-care platform with three different dashboards — and turned into a habit of finishing things end to end: data or design, through the API, into a UI someone could click through.</p>
+    <p>I'm most at home moving across the stack — React on the front, Node or Laravel or FastAPI underneath, MySQL holding it together — and I'm increasingly drawn to the seam between conventional software engineering and applied ML, where a model is just another service the frontend has to talk to.</p>
   </div>
 </section>
 
@@ -390,22 +392,22 @@ footer p.lede { color: var(--ink-soft); max-width: 42ch; }
   <div class="wrap">
     <div class="section-head">
       <h2>Selected work</h2>
-      <span class="hero-role">7 shipped projects, 2024â€“2025</span>
+      <span class="hero-role">10 shipped projects, 2024–2026</span>
     </div>
 
     <div class="work-grid">
 
       <article class="card">
         <div class="card-top">
-          <h3>VinuCare â€” Pet Care Platform</h3>
+          <h3>VinuCare — Pet Care Platform</h3>
           <span class="card-role">Team Lead</span>
         </div>
-        <p>Led a team building a full-stack pet care platform: appointment booking, an online pet-product shop, and role-based dashboards for Doctor, Nurse, and Admin â€” with live analytics for admins, Google sign-in, real-time staff notifications over Socket.io, and transactional email via Resend.</p>
+        <p>Led a team building a full-stack pet care platform: appointment booking, an online pet-product shop, and role-based dashboards for Doctor, Nurse, and Admin — with live analytics for admins, Google sign-in, real-time staff notifications over Socket.io, and transactional email via Resend. Deployed live on Azure.</p>
         <div class="stack-row">
           <span class="chip">React</span><span class="chip">Node/Express</span><span class="chip">MySQL</span><span class="chip">Socket.io</span>
         </div>
-        <a class="card-link" href="https://github.com/Zyphronix-space/VinuCare" target="_blank" rel="noopener">
-          github.com/Zyphronix-space/VinuCare
+        <a class="card-link" href="https://witty-stone-0dc7a5c00.7.azurestaticapps.net" target="_blank" rel="noopener">
+          Live demo
           <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9"/></svg>
         </a>
       </article>
@@ -419,8 +421,8 @@ footer p.lede { color: var(--ink-soft); max-width: 42ch; }
         <div class="stack-row">
           <span class="chip">Laravel</span><span class="chip">PHP</span><span class="chip">Alpine.js</span><span class="chip">Tailwind</span><span class="chip">MySQL</span>
         </div>
-        <a class="card-link" href="https://github.com/Zyphronix-space/Event-booking-management-" target="_blank" rel="noopener">
-          github.com/Zyphronix-space/Event-booking-management-
+        <a class="card-link" href="https://github.com/Zyphronix-space/Event-booking-management-system" target="_blank" rel="noopener">
+          github.com/Zyphronix-space/Event-booking-management-system
           <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9"/></svg>
         </a>
       </article>
@@ -430,22 +432,79 @@ footer p.lede { color: var(--ink-soft); max-width: 42ch; }
           <h3>House Price Predictor</h3>
           <span class="card-role">Individual</span>
         </div>
-        <p>Trained and compared Linear Regression and Random Forest models on the California Housing dataset, selected the better performer by MAE and RÂ², then served live predictions through a FastAPI backend to a React frontend.</p>
+        <p>Trained and compared Linear Regression and Random Forest models on the California Housing dataset, selected the better performer by MAE and R², then served live predictions through a FastAPI backend to a React frontend — with a model-explainability view, a what-if simulator, error analysis, and a live dataset explorer beyond just a prediction form.</p>
         <div class="stack-row">
           <span class="chip">Python</span><span class="chip">scikit-learn</span><span class="chip">FastAPI</span><span class="chip">React</span>
         </div>
-        <a class="card-link" href="https://github.com/Zyphronix-space/house-price-predictor" target="_blank" rel="noopener">
-          github.com/Zyphronix-space/house-price-predictor
+        <div class="card-links">
+          <a class="card-link" href="https://house-price-predictor-three-nu.vercel.app" target="_blank" rel="noopener">
+            Live demo
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a class="card-link" href="https://github.com/Zyphronix-space/house-price-predictor" target="_blank" rel="noopener">
+            github.com/Zyphronix-space/house-price-predictor
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <h3>City Snapshot Service</h3>
+          <span class="card-role">Individual</span>
+        </div>
+        <p>A Ballerina integration API built for a WSO2 internship application: give it a city and it geocodes it, then fetches live weather and a currency exchange rate from two independent APIs concurrently using Ballerina's <code>start</code>/<code>wait</code>, merging both into one response.</p>
+        <div class="stack-row">
+          <span class="chip">Ballerina</span><span class="chip">Azure App Service</span><span class="chip">Static Web Apps</span>
+        </div>
+        <div class="card-links">
+          <a class="card-link" href="https://delightful-mud-0758db600.7.azurestaticapps.net" target="_blank" rel="noopener">
+            Live demo
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a class="card-link" href="https://github.com/Zyphronix-space/city-snapshot-service" target="_blank" rel="noopener">
+            github.com/Zyphronix-space/city-snapshot-service
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <h3>AI Research Agent</h3>
+          <span class="card-role">Individual</span>
+        </div>
+        <p>An agentic assistant that decides for itself when to search the web, run a calculation, or just answer directly — Gemini orchestrates tool calls with every planning and tool-call step streamed to the UI as a live trace, not a hidden black box.</p>
+        <div class="stack-row">
+          <span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">React</span><span class="chip">Gemini API</span>
+        </div>
+        <a class="card-link" href="https://github.com/Zyphronix-space/ai-research-agent" target="_blank" rel="noopener">
+          github.com/Zyphronix-space/ai-research-agent
           <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9"/></svg>
         </a>
       </article>
 
       <article class="card">
         <div class="card-top">
-          <h3>Resume â†” Job Match Analyzer</h3>
+          <h3>Chat With Your Documents (RAG)</h3>
           <span class="card-role">Individual</span>
         </div>
-        <p>Scores how well a CV matches a job description using sentence embeddings and cosine similarity â€” real semantic matching, not keyword overlap â€” with PDF extraction and a skills-taxonomy gap analysis showing exactly what's missing.</p>
+        <p>Upload a PDF/TXT/MD file and ask questions grounded only in its content: chunking via <code>langchain-text-splitters</code>, sentence-transformer embeddings in a persistent Chroma vector store, and Gemini for generation — streamed token-by-token with clickable citation chips linking back to the exact source passage.</p>
+        <div class="stack-row">
+          <span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">Chroma</span><span class="chip">sentence-transformers</span><span class="chip">React</span>
+        </div>
+        <a class="card-link" href="https://github.com/Zyphronix-space/doc-chat-rag" target="_blank" rel="noopener">
+          github.com/Zyphronix-space/doc-chat-rag
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9"/></svg>
+        </a>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <h3>Resume ↔ Job Match Analyzer</h3>
+          <span class="card-role">Individual</span>
+        </div>
+        <p>Scores how well a CV matches a job description using sentence embeddings and cosine similarity — real semantic matching, not keyword overlap — with PDF extraction and a skills-taxonomy gap analysis showing exactly what's missing.</p>
         <div class="stack-row">
           <span class="chip">Python</span><span class="chip">sentence-transformers</span><span class="chip">FastAPI</span><span class="chip">React</span>
         </div>
@@ -460,7 +519,7 @@ footer p.lede { color: var(--ink-soft); max-width: 42ch; }
           <h3>Furniture Management System</h3>
           <span class="card-role">Individual</span>
         </div>
-        <p>A role-based desktop app with five dashboards â€” Admin, Store Manager, Inventory Clerk, Warehouse Staff, Customer â€” covering product, category, and order management plus invoicing, with custom-themed Swing UI throughout.</p>
+        <p>A role-based desktop app with five dashboards — Admin, Store Manager, Inventory Clerk, Warehouse Staff, Customer — covering product, category, and order management plus invoicing, with custom-themed Swing UI throughout.</p>
         <div class="stack-row">
           <span class="chip">Java</span><span class="chip">Java Swing</span><span class="chip">MySQL</span>
         </div>
@@ -475,7 +534,7 @@ footer p.lede { color: var(--ink-soft); max-width: 42ch; }
           <h3>Library Management System</h3>
           <span class="card-role">Individual</span>
         </div>
-        <p>A desktop library app with role-based login and a modular multi-screen dashboard for book, member, and borrow/return management â€” with credentials pulled from environment variables instead of hardcoded into the source.</p>
+        <p>A desktop library app with role-based login and a modular multi-screen dashboard for book, member, and borrow/return management — with credentials pulled from environment variables instead of hardcoded into the source.</p>
         <div class="stack-row">
           <span class="chip">Python</span><span class="chip">Tkinter</span><span class="chip">MySQL</span>
         </div>
@@ -491,7 +550,7 @@ footer p.lede { color: var(--ink-soft); max-width: 42ch; }
       <p class="eyebrow">Also on GitHub</p>
       <div class="other-list">
         <a href="https://github.com/Zyphronix-space/Film-vault-" target="_blank" rel="noopener">FilmVault</a>
-        <span>â€” a movie/TV showcase site in vanilla HTML, CSS &amp; JS</span>
+        <span>— a movie/TV showcase site in vanilla HTML, CSS &amp; JS</span>
       </div>
     </div>
   </div>
@@ -534,7 +593,7 @@ footer p.lede { color: var(--ink-soft); max-width: 42ch; }
     <div class="section-head"><h2>Education</h2></div>
 
     <div class="edu-item">
-      <div class="edu-year">2024 â€” Present</div>
+      <div class="edu-year">2024 — Present</div>
       <div>
         <h3>Bachelor of Information Technology</h3>
         <p>Lanka Nippon BizTech Institute (LNBTI), Maharagama</p>
@@ -586,7 +645,7 @@ footer p.lede { color: var(--ink-soft); max-width: 42ch; }
 
     <div class="fine-print">
       <span>Stephan Praweera</span>
-      <span>Built by hand â€” no template</span>
+      <span>Built by hand — no template</span>
     </div>
   </div>
 </footer>
